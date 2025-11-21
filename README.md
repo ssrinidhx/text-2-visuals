@@ -95,6 +95,13 @@ Text2Visuals/
 7. PNG + prompt are stored in user history.
 8. User can download visuals or revisit from history.
 
+## Sample Results:
+1. Mindmap:
+<img width="4090" height="1512" alt="Sample Mindmap" src="https://github.com/user-attachments/assets/d55d31e9-1619-458b-bea5-9c58cc5ca730" />
+
+2. Flowchart:
+<img width="2564" height="1220" alt="Sample Flowchart" src="https://github.com/user-attachments/assets/4fbf777b-cdf3-4502-9afc-9f683e93bc4c" />
+
 # Future Enhancements:
 - Allow editing of generated nodes.
 - Multi-language input support.
